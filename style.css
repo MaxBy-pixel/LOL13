@@ -1,0 +1,51 @@
+ .webstudio  {
+  font-size: 26px;
+  font-family: "Raleway", sans-serif;
+  color: cyan;
+}
+.solutions {
+    justify-content: center;
+    color: #FFFFFF;
+    background-color: #2F303A;
+    display: flex;
+    width: 1600px;
+    height: 600px;
+    top: 80px;
+      font-size: 44px;
+      font-family: font-family'Roboto', sans-serif;  
+}
+.info {
+  font-family: font-family'Roboto', sans-serif;
+  font-size: 14px;
+  color: black;
+   display: flex;
+   gap: 40px;
+  align-items: center;
+  align-items: end;
+  flex-direction: row;
+}
+.info1 {
+  color: #2196F3;
+  font-size: 14px;
+}
+.info2 {
+  font-size: 14px;
+  display: flex;
+}
+a {
+  text-decoration: none;
+}
+.button {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.sale {
+  color: #FFFFFF;
+  background-color: #2196F3;
+}
+.info5 {
+  font-family: font-family'Roboto', sans-serif;
+  font-size: 14px;
+  color: black;
+}
