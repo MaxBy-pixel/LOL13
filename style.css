@@ -1,51 +1,23 @@
- .webstudio  {
-  font-size: 26px;
-  font-family: "Raleway", sans-serif;
-  color: cyan;
+.section-main {
+  
 }
-.solutions {
-    justify-content: center;
-    color: #FFFFFF;
-    background-color: #2F303A;
-    display: flex;
-    width: 1600px;
-    height: 600px;
-    top: 80px;
-      font-size: 44px;
-      font-family: font-family'Roboto', sans-serif;  
-}
-.info {
-  font-family: font-family'Roboto', sans-serif;
-  font-size: 14px;
-  color: black;
+.header-main {
+  size: 14px;
+   font-family: "Roboto Condensed", sans-serif;
    display: flex;
-   gap: 40px;
-  align-items: center;
-  align-items: end;
-  flex-direction: row;
+   flex-wrap: wrap;
+   gap: 60px;
+   list-style-type: none;
 }
-.info1 {
-  color: #2196F3;
-  font-size: 14px;
-}
-.info2 {
-  font-size: 14px;
+.webstudio {
+  size: 100px;
   display: flex;
+  color: blue;
+   font-family: "Raleway", sans-serif;
+
 }
-a {
-  text-decoration: none;
-}
-.button {
+.header-container {
   display: flex;
-  text-align: center;
-  justify-content: center;
+  list-style: none;
 }
-.sale {
-  color: #FFFFFF;
-  background-color: #2196F3;
-}
-.info5 {
-  font-family: font-family'Roboto', sans-serif;
-  font-size: 14px;
-  color: black;
-}
+
